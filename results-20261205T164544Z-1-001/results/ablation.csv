@@ -1,0 +1,6 @@
+model,Macro F1,Δ vs full,Balanced Acc,Params
+Ablation: Full model,0.9170 ± 0.0032,0.0,0.9292 ± 0.0006,"564,845"
+Ablation: w/o SE attention,0.9200 ± 0.0031,0.0029913243977262027,0.9279 ± 0.0016,"546,701"
+Ablation: w/o multi-scale stem,0.9129 ± 0.0017,-0.004038621272209664,0.9298 ± 0.0033,"564,749"
+Ablation: w/o residual skips,0.8420 ± 0.1005,-0.07493513271631835,0.8765 ± 0.0821,"517,325"
+Ablation: avg-pool only,0.9194 ± 0.0024,0.002458225719843332,0.9262 ± 0.0011,"537,197"

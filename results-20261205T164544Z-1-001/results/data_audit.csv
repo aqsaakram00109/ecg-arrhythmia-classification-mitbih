@@ -1,0 +1,10 @@
+,Train,Test
+Beats,87554.0,21892
+NaN values,0.0,0
+Inf values,0.0,0
+Global min,0.0,0.0
+Global max,1.0,1.0
+"% beats already min-max in [0,1]",99.76129017520617,99.79444545952859
+Exact duplicate beats (same waveform & label),0.0,-
+Beats in label-conflicting duplicate groups,0.0,-
+Train/Test identical waveforms,0.0,0 (test beats also present in train)

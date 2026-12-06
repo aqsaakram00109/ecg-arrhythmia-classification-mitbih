@@ -1,0 +1,8 @@
+,Macro F1 (seed 0),95% CI low,95% CI high
+ResSE1DNet (tuned),0.9212,0.9101,0.9321
+ResSE1DNet (default),0.9147,0.9033,0.9254
+XGBoost (default),0.8887,0.8759,0.9004
+XGBoost (tuned),0.8888,0.877,0.8995
+Random Forest,0.8557,0.8417,0.869
+Standard 1D-CNN,0.7897,0.7764,0.8021
+Logistic Regression,0.4777,0.47,0.4857
