@@ -100,8 +100,6 @@ leaderboard_mean_std.csv, leaderboard_means_numeric.csv, leaderboard_stds_numeri
 
  **Results**
 
-Fill this section after running the notebook. Copy the numbers from results/leaderboard_mean_std.csv (mean ± SD over seeds). Do not copy numbers from a smoke test.
-
 Model	Accuracy	Macro precision	Macro recall	Macro F1	MCC	Macro AUPRC
 Logistic Regression						
 Random Forest						
@@ -112,12 +110,6 @@ ResSE1DNet (default)
 ResSE1DNet (tuned)						
 
 Best model (by macro F1): to be filled. See results/best_model_and_reasons.md for the five computed reasons.
-
-Once the figures are committed, you can embed them, for example:
-
-markdown
-![Model comparison](figures/fig12b_metric_comparison_best_model.png)
-![Confusion matrices](figures/fig10_confusion_matrices.png)
 
  **Reproducibility**
 
@@ -156,6 +148,7 @@ bibtex
   year   = {2026},
   note   = {GitHub repository: https://github.com/<USERNAME>/<REPO>}
 }
+
  **License and disclaimer**
 
 
